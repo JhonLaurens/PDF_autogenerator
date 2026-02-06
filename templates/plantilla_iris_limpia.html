@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Carta Cesión Iris</title>
+    <style>
+      /* Estilos Finales para PDF de Alta Fidelidad v3 (con Puntos) */
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      body {
+        font-family: Helvetica, Arial, sans-serif;
+        font-size: 11pt;
+        line-height: 16pt; /* Espacio entre líneas legible */
+        color: #606060;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 40px 50px;
+        text-align: justify;
+      }
+
+      /* --- RESETEO Y CONTROL DE ESPACIADO VERTICAL --- */
+      .container p,
+      .container ul,
+      .container div {
+        margin: 0;
+        padding: 0;
+      }
+
+      .container p,
+      .container ul {
+        margin-bottom: 22pt; /* Separación de párrafos inconfundible */
+      }
+      /* --- FIN DE RESETEO --- */
+
+      .header {
+        text-align: left;
+        margin-bottom: 30pt;
+      }
+
+      .bold {
+        font-weight: bold;
+      }
+
+      .italic {
+        font-style: italic;
+      }
+
+      .reference {
+        margin-bottom: 25pt;
+      }
+
+      .footer {
+        margin-top: 30pt;
+        font-size: 9pt;
+        text-align: center;
+        color: #888;
+      }
+
+      ul {
+        list-style-type: disc;
+        padding-left: 40px; /* Mantenemos la sangría de la lista */
+      }
+
+      .banner img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 30pt;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="banner">
+        <img
+          src="images/banner-generico-coltefinanciera.jpg"
+          alt="Banner Coltefinanciera"
+        />
+      </div>
+      <div class="header">
+        <p>Medellín, <span class="bold">{{ fecha }}</span></p>
+      </div>
+
+      <p>
+        Señor(a):<br />
+        <span class="bold italic">{{ nombre }}</span><br />
+        <span class="bold italic">c.c: {{ documento_id }}</span>
+      </p>
+
+      <p class="reference">
+        <span class="bold">Referencia:</span> Obligación #
+        <span class="bold">{{ numero_obligacion }}</span> con pagaré No.
+        <span class="bold">{{ numero_pagare }}</span> cedida por
+        <span class="bold"
+          >Coltefinanciera S.A. Compañía de Financiamiento</span
+        >
+        a <span class="bold">Iris CF Compañía de financiamiento S.A.</span>
+      </p>
+
+      <p>
+        Respetado(a) Señor(a) <span class="bold italic">{{ nombre }}</span>,
+      </p>
+
+      <p>
+        Con este documento, formalmente nos permitimos comunicarle que su
+        crédito de la referencia, que fue originado por
+        <span class="bold">{{ nombre_originador }}</span> (en adelante, “<span
+          class="bold"
+          >{{ en_adelante }}</span
+        >“) el pasado <span class="bold">{{ fecha_originacion }}</span>, que fue
+        adquirido por Coltefinanciera S.A. Compañía de Financiamiento (en
+        adelante, “Coltefinanciera”) el
+        <span class="bold">{{ fecha_compra }}</span> y que, a su vez, fue cedida
+        el <span class="bold">{{ fecha_venta }}</span> por Coltefinanciera a
+        Iris CF Compañía de financiamiento S.A. (en adelante, “<span
+          class="bold"
+          >Iris CF</span
+        >”), identificada con NIT. 811.007.729-4, trasladando su titularidad y,
+        en consecuencia, el derecho para el cobro de la obligación.
+      </p>
+
+      <p>
+        Con esta comunicación, la entidad cumple con las disposiciones
+        contenidas en el artículo 12 de la Ley 1266 de 2008, así como los
+        dispuesto en el Decreto 2952 de 2010, Ley 1581 de 2012, Decreto 1377 de
+        2013 (habeas data), con lo cual se informa que el estado de su crédito
+        será reportado a las centrales de información.
+      </p>
+
+      <p>
+        Para tramitar cualquier solicitud o requerir información adicional
+        relacionado con su Obligación, puede comunicarse a las líneas de
+        atención al ciudadano de <span class="bold">{{ en_adelante }}</span>:
+      </p>
+
+      <ul>
+        <li>
+          <span class="bold">Correo Electrónico:</span>
+          servicioalcliente@turespaldo.co
+        </li>
+        <li><span class="bold">Página Web:</span> www.turespaldo.co</li>
+        <li><span class="bold">Línea telefónica:</span> (601) 9157114</li>
+        <li><span class="bold">Línea Nacional:</span> (01800) 5184359</li>
+        <li><span class="bold">WhatsApp:</span> 317 646 74 76</li>
+      </ul>
+
+      <p>
+        Con motivo de la cesión, en un tiempo no mayor a 30 días a partir de la
+        fecha de esta comunicación, le corresponde a
+        <span class="bold">Iris CF</span> dar los reportes sobre el
+        comportamiento financiero de esta obligación ante las centrales de
+        información.
+      </p>
+
+      <p>
+        A partir de la fecha de la presente comunicación
+        <span class="bold">{{ en_adelante }}</span>, será quien se encargue de
+        atender las peticiones, quejas o reclamos relacionadas con la obligación
+        relacionada en la referencia.
+      </p>
+
+      <p>
+        Queremos agradecerle por darnos la oportunidad de ofrecerle nuestros
+        servicios financieros y dejamos a su total disposición todo el
+        portafolio de productos de nuestra entidad.
+      </p>
+
+      <p>
+        <span class="bold"
+          >Coltefinanciera S.A. Compañía de Financiamiento.</span
+        >
+      </p>
+
+      <div class="footer">
+        <p>&copy; 2025 Coltefinanciera S.A | www.coltefinanciera.com.co</p>
+      </div>
+    </div>
+  </body>
+</html>

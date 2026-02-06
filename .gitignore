@@ -1,0 +1,23 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env
+
+# Archivos de cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos generados
+/output/*
+!/output/.gitkeep
+
+# Archivos de datos del usuario
+/data/*
+!/data/.gitkeep
+
+# Configuraciones de IDE
+.idea/
+.vscode/
